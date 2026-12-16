@@ -13,5 +13,7 @@ source virtural_environnement/bin/activate
 I instaled the packages :
 pip install numpy pandas matplotlib seaborn SciencePlots
 
+## Important 
+don't put spaces in data files names
 
 
